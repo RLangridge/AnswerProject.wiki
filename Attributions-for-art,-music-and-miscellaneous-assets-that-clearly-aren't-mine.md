@@ -1,4 +1,5 @@
-# I'm assuming all projects will use Unreal Engine assets; thanks Unreal!
+# I'm assuming all projects will use Unreal Engine assets
+Thanks Unreal!
 
 # Skippable Music Answer
 Music was created by SketchyLogic. 
